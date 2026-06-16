@@ -279,7 +279,7 @@ dataset = builder.build_full_dataset()
 
 - **[LINEAGE](../1_LINEAGE/)** — The AI curriculum powering ATLAS-AI
 - **[ATLAS-SDK](../../1_ALTRUVA_GROUP/2_ATLAS_SDK/)** — System generation from causal understanding
-- **[LAEM Institute](https://laeminstitute.org/)** — Educational mission for African technologists
+- **[LAEM Institute](https://ecconcepts.netlify.app/)** — Educational mission for Talents.
 
 ---
 
@@ -306,8 +306,8 @@ Apache License 2.0 - See [LICENSE](./LICENSE)
 
 - **Issues**: [GitHub Issues](https://github.com/altruva-lab/atlas-ai/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/altruva-lab/atlas-ai/discussions)
-- **Twitter**: [@AltruvaLab](https://twitter.com/altruvalab)
-- **Email**: support@altruvalab.io
+- **Twitter**: [@ennas_de](https://twitter.com/ennas_de)
+- **Email**: dev.abdulhakeem@gmail.com
 
 ---
 
@@ -384,7 +384,7 @@ This project is licensed under the [Apache License 2.0](./LICENSE).
 
 ATLAS-AI is maintained by the **Altruva Lab** team. For questions or collaboration:
 
-- 📧 Email: [team@altruvalab.io](mailto:team@altruvalab.io)
+- 📧 Email: [dev.abdulhakeem@gmail.com](mailto:dev.abdulhakeem@gmail.com)
 - 🤝 GitHub: [altruva-lab](https://github.com/altruva-lab)
 
 ---
